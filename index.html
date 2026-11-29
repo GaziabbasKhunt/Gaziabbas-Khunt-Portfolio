@@ -766,6 +766,12 @@
       transform: scale(1.06);
     }
 
+    #carousel-calculator .project-img {
+      object-fit: contain;
+      padding: 10px 10px 24px 10px;
+      box-sizing: border-box;
+    }
+
     /* Carousel Nav Overlay */
     .carousel-dots {
       position: absolute;
@@ -1524,12 +1530,14 @@
         <!-- Project 2: Vision Calculator -->
         <div class="glass-card project-card">
           <div class="project-media" id="carousel-calculator">
-            <img src="images/vision-calculator-logo.png" alt="Vision Calculator Logo" class="project-img active">
-            <img src="images/vision-calculator-app.png" alt="Vision Calculator App Interface" class="project-img">
+            <img src="images/vision-calculator-dark.png" alt="Vision Calculator Dark Mode Interface" class="project-img active">
+            <img src="images/vision-calculator-light.png" alt="Vision Calculator Light Mode Interface" class="project-img">
+            <img src="images/vision-calculator-logo.png" alt="Vision Calculator Logo" class="project-img">
 
             <div class="carousel-dots">
               <span class="dot active" onclick="setSlide('carousel-calculator', 0)"></span>
               <span class="dot" onclick="setSlide('carousel-calculator', 1)"></span>
+              <span class="dot" onclick="setSlide('carousel-calculator', 2)"></span>
             </div>
           </div>
 
