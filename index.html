@@ -1379,6 +1379,17 @@
               </ul>
             </div>
 
+            <!-- Project Item: Gotham Restaurant -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <span class="timeline-date">2026</span>
+              <h4 class="timeline-title">Gotham Fine Dining – Restaurant Web App</h4>
+              <div class="timeline-subtitle">Full-Featured Dining &amp; Reservation UI</div>
+              <p class="timeline-desc">
+                Dark-luxury fine dining web application featuring interactive menu filtering, dish quick-view, favorites, cart, and table reservations.
+              </p>
+            </div>
+
             <!-- Project Item: Aurelio Watch -->
             <div class="timeline-item">
               <div class="timeline-dot"></div>
@@ -1515,6 +1526,44 @@
             <div class="project-actions">
               <a href="#resume" class="btn btn-outline btn-sm" style="width: 100%;">
                 <i class="fas fa-briefcase"></i> Internship Project Details
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 1: Gotham Fine Dining -->
+        <div class="glass-card project-card">
+          <div class="project-media" id="carousel-gotham">
+            <img src="images/gotham-hero.jpg" alt="Gotham Fine Dining Hero" class="project-img active">
+            <img src="images/gotham-menu.jpg" alt="Gotham Fine Dining Interactive Menu" class="project-img">
+            <img src="images/gotham-about.jpg" alt="Gotham Fine Dining Story" class="project-img">
+
+            <div class="carousel-dots">
+              <span class="dot active" onclick="setSlide('carousel-gotham', 0)"></span>
+              <span class="dot" onclick="setSlide('carousel-gotham', 1)"></span>
+              <span class="dot" onclick="setSlide('carousel-gotham', 2)"></span>
+            </div>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">Gotham Fine Dining – Restaurant Web App</h3>
+            <p class="project-desc">
+              A dark-luxury fine dining web application built with TypeScript and React. Features an interactive culinary menu with Chef's Choice &amp; Veg filters, dish quick-view, favorites, cart management, and table reservations.
+            </p>
+
+            <div class="tech-tags" style="margin-bottom: 1.25rem;">
+              <span class="badge">TypeScript</span>
+              <span class="badge">React</span>
+              <span class="badge">Tailwind CSS</span>
+              <span class="badge">Vercel</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://gotham-restaurant-mb38.vercel.app/" target="_blank" class="btn btn-primary btn-sm" style="flex: 1;">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+              <a href="https://github.com/GaziabbasKhunt/gotham-restaurant" target="_blank" class="btn btn-outline btn-sm" style="flex: 1;">
+                <i class="fab fa-github"></i> Source Code
               </a>
             </div>
           </div>
@@ -1904,7 +1953,7 @@
 
     // Auto rotate project galleries
     setInterval(() => {
-      const galleries = ['carousel-visionstore', 'carousel-calculator'];
+      const galleries = ['carousel-gotham', 'carousel-visionstore', 'carousel-calculator'];
       galleries.forEach(id => {
         const container = document.getElementById(id);
         if (!container) return;
